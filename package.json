@@ -1,0 +1,11 @@
+{
+  "name": "autocomplete-spell-demo",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -k \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "test": "node backend/tests/storage.test.js"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

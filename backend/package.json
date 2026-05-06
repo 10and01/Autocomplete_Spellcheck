@@ -1,0 +1,13 @@
+{
+  "name": "backend",
+  "private": true,
+  "scripts": {
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "dictionary-en": "^3.2.0",
+    "nspell": "^2.1.5",
+    "pyright": "^1.1.374",
+    "ws": "^8.17.0"
+  }
+}
